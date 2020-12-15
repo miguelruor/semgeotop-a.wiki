@@ -2,6 +2,9 @@ Bienvenido a semgeotop-a wiki!
 
 Aquí tendremos las referencias que consultamos para este proyecto.
 
+Página original:
+http://seminargeotop-a.com/
+
 Documentación de React:
 https://es.reactjs.org/docs/getting-started.html#learn-react
 
